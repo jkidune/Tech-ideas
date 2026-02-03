@@ -1,0 +1,32 @@
+[
+  {
+    "name": "3K",
+    "niche": "Agency/Portfolio",
+    "persona": "Freelancer or small agency looking for a professional online presence.",
+    "insight": "High popularity suggests a strong demand for visually appealing agency templates."
+  },
+  {
+    "name": "1.7K",
+    "niche": "Personal Portfolio/Blog",
+    "persona": "Individual designer or writer showcasing their work and thoughts.",
+    "insight": "Solid interest in templates catered to showcasing personal work and ideas."
+  },
+  {
+    "name": "214",
+    "niche": "Niche Specific (e.g., Landing Page/Event)",
+    "persona": "Businesses or individuals needing a focused landing page for specific purposes.",
+    "insight": "Lower traction, possibly due to a narrow focus or marketing challenges."
+  },
+  {
+    "name": "2.3K",
+    "niche": "SaaS/Startup Landing Page",
+    "persona": "Startups looking for a sleek and conversion-focused landing page.",
+    "insight": "High popularity indicates a market for clean, conversion-optimized landing pages."
+  },
+  {
+    "name": "1.4K",
+    "niche": "Small Business Website",
+    "persona": "Small business owners needing an easy-to-use and presentable website.",
+    "insight": "Good traction showing demand for accessible templates for smaller businesses."
+  }
+]

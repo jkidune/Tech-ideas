@@ -1,0 +1,14 @@
+{
+  "name": "framer-marketplace-analyzer",
+  "version": "1.0.0",
+  "description": "Scrapes Framer templates and calculates trend velocity.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "fs-extra": "^11.1.1",
+    "puppeteer": "^24.36.1"
+  }
+}
